@@ -86,7 +86,7 @@ spec:
 
   steps:
     - name: pull-and-push-images
-      image: quay.io/konflux-ci/release-service-utils@sha256:def74473ef2a7acfaa2a3cff2a806634d5b91420150c003b8d461e4198d1035f
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:9a6148a6466e7896e4543ae93c6b314741ca54be4498542edf18806555d0ff64
       computeResources:
         limits:
           memory: 512Mi
